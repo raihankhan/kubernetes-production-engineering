@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 890 425" role="img" aria-label="Local lab topology">
+<defs><marker id="arrow" markerWidth="9" markerHeight="9" refX="8" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 Z" fill="#64748b"/></marker></defs>
+<rect width="890" height="425" rx="18" fill="#f1f5f9"/>
+<text x="28" y="38" font-family="Arial,sans-serif" font-size="23" font-weight="bold" fill="#0f172a">Local lab topology</text>
+<text x="28" y="62" font-family="Arial,sans-serif" font-size="14" fill="#475569">Conceptual layout · all nodes run as containers on Docker Desktop</text>
+<path d="M445 160 V200" fill="none" stroke="#64748b" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M390 270 V295 H190 V325" fill="none" stroke="#64748b" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M500 270 V295 H700 V325" fill="none" stroke="#64748b" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="320" y="90" width="250" height="70" rx="12" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="445.0" y="117" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" font-weight="bold" fill="#0f172a">macOS</text>
+<text x="445.0" y="138" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" fill="#334155">Docker Desktop + kubectl</text>
+<rect x="320" y="200" width="250" height="70" rx="12" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.5"/>
+<text x="445.0" y="227" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" font-weight="bold" fill="#0f172a">Control plane</text>
+<text x="445.0" y="248" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" fill="#334155">API and controllers</text>
+<rect x="65" y="325" width="250" height="70" rx="12" fill="#dcfce7" stroke="#16a34a" stroke-width="1.5"/>
+<text x="190.0" y="352" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" font-weight="bold" fill="#0f172a">Worker 1</text>
+<text x="190.0" y="373" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" fill="#334155">Application Pods</text>
+<rect x="575" y="325" width="250" height="70" rx="12" fill="#dcfce7" stroke="#16a34a" stroke-width="1.5"/>
+<text x="700.0" y="352" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" font-weight="bold" fill="#0f172a">Worker 2</text>
+<text x="700.0" y="373" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" fill="#334155">Application Pods</text>
+</svg>

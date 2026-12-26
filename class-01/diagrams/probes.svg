@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 875 210" role="img" aria-label="Container health checks">
+<defs><marker id="arrow" markerWidth="9" markerHeight="9" refX="8" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 Z" fill="#64748b"/></marker></defs>
+<rect width="875" height="210" rx="18" fill="#f1f5f9"/>
+<text x="28" y="38" font-family="Arial,sans-serif" font-size="23" font-weight="bold" fill="#0f172a">Container health checks</text>
+<text x="28" y="62" font-family="Arial,sans-serif" font-size="14" fill="#475569">Each probe answers a different operational question</text>
+<rect x="25" y="105" width="245" height="72" rx="12" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="147.5" y="132" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" font-weight="bold" fill="#0f172a">Startup</text>
+<text x="147.5" y="153" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" fill="#334155">Has initialization finished?</text>
+<rect x="315" y="105" width="245" height="72" rx="12" fill="#dcfce7" stroke="#16a34a" stroke-width="1.5"/>
+<text x="437.5" y="132" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" font-weight="bold" fill="#0f172a">Readiness</text>
+<text x="437.5" y="153" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" fill="#334155">Can it receive traffic?</text>
+<rect x="605" y="105" width="245" height="72" rx="12" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.5"/>
+<text x="727.5" y="132" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" font-weight="bold" fill="#0f172a">Liveness</text>
+<text x="727.5" y="153" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" fill="#334155">Should it restart?</text>
+</svg>

@@ -1,0 +1,16 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: prometheus-config
+  namespace: observe
+data:
+  prometheus.yml: |
+    global:
+      scrape_interval: 5s
+    scrape_configs:
+      - job_name: lab-frontend
+        static_configs:
+          - targets: ["lab-frontend:8080"]
+      - job_name: lab-worker
+        static_configs:
+          - targets: ["lab-worker:8080"]

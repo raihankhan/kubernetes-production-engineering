@@ -1,0 +1,36 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: lab-frontend
+  namespace: observe
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: lab-frontend
+  template:
+    metadata:
+      labels:
+        app: lab-frontend
+    spec:
+      containers:
+        - name: lab-frontend
+          image: course-telemetry:1
+          imagePullPolicy: IfNotPresent
+          env:
+            - name: APP_ROLE
+              value: lab-frontend
+          ports:
+            - containerPort: 8080
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: lab-frontend
+  namespace: observe
+spec:
+  selector:
+    app: lab-frontend
+  ports:
+    - port: 8080
+      targetPort: 8080

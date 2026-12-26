@@ -1,0 +1,7 @@
+flowchart LR
+    S[Workload snapshot] --> T[Snapshot functions]
+    A[Agent Job] --> M[Ollama model]
+    M -->|tool request| A
+    A --> T
+    T -->|recorded status| A
+    A --> L[Job logs]

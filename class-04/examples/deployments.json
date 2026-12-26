@@ -1,0 +1,6 @@
+[
+  {"name": "frontend", "desired": 3, "ready": 3, "available": 3, "conditions": []},
+  {"name": "checkoutservice", "desired": 2, "ready": 1, "available": 1,
+   "conditions": [{"type": "Available", "status": "True", "reason": "MinimumReplicasAvailable"}]},
+  {"name": "cartservice", "desired": 1, "ready": 1, "available": 1, "conditions": []}
+]

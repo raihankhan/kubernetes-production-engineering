@@ -1,0 +1,12 @@
+flowchart LR
+    F[Lab frontend] --> W[Lab worker]
+    F --> O[OTel Collector]
+    W --> O
+    O --> T[Tempo]
+    F --> L[Loki]
+    W --> L
+    F --> P[Prometheus]
+    W --> P
+    G[Grafana] --> T
+    G --> L
+    G --> P

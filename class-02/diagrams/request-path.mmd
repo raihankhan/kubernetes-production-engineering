@@ -1,0 +1,6 @@
+flowchart LR
+    C[Browser] --> G[Envoy Gateway]
+    G --> R[HTTPRoute]
+    R --> S[Frontend Service]
+    S --> P[Frontend Pod]
+    R -->|version path| V[Stable and canary Services]

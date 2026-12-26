@@ -1,0 +1,36 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: lab-worker
+  namespace: observe
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: lab-worker
+  template:
+    metadata:
+      labels:
+        app: lab-worker
+    spec:
+      containers:
+        - name: lab-worker
+          image: course-telemetry:1
+          imagePullPolicy: IfNotPresent
+          env:
+            - name: APP_ROLE
+              value: lab-worker
+          ports:
+            - containerPort: 8080
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: lab-worker
+  namespace: observe
+spec:
+  selector:
+    app: lab-worker
+  ports:
+    - port: 8080
+      targetPort: 8080

@@ -1,0 +1,38 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: queue-worker
+  namespace: queue-lab
+spec:
+  replicas: 0
+  selector:
+    matchLabels:
+      app: queue-worker
+  template:
+    metadata:
+      labels:
+        app: queue-worker
+    spec:
+      containers:
+        - name: worker
+          image: redis:7.4-alpine
+          command:
+            - sh
+            - -c
+            - |
+              while true; do
+                job=$(redis-cli -h queue-redis LPOP jobs)
+                if [ -n "$job" ]; then
+                  echo "Processing $job"
+                  sleep 2
+                else
+                  sleep 1
+                fi
+              done
+          resources:
+            requests:
+              cpu: 25m
+              memory: 32Mi
+            limits:
+              cpu: 100m
+              memory: 64Mi
